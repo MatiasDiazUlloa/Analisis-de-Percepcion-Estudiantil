@@ -71,4 +71,4 @@ Las tablas y gráficos se generan a partir de `Datos Encuesta Celular UFT.xlsx`.
 
 ## Autoría
 
-Proyecto desarrollado por Matías Díaz junto con Gabriel Espinoza, Martin Monsalve, Gabriel Garrido y Luis Álvarez.
+Proyecto desarrollado por Matías Díaz.
