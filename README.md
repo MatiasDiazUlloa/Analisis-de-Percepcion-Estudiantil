@@ -1,4 +1,4 @@
-# Analisis Estadistico Estudiantil
+# Analisis de Percepción Estudiantil
 
 Proyecto de estadística descriptiva, probabilidad y análisis bivariado basado en una encuesta aplicada a estudiantes de la Universidad Finis Terrae. El objetivo es estudiar cómo el uso del celular se relaciona con las horas de estudio, las revisiones durante clase y el rendimiento académico.
 
